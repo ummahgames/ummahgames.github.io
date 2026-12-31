@@ -63,6 +63,29 @@ h2 { font-size: 36px; font-weight: 900; letter-spacing: -1.2px; line-height: 1.2
 .game-card { display: flex; flex-direction: column; background: #fffefa; border: 1px solid #e2e5db; border-radius: 17px; overflow: hidden; transition: transform .2s, box-shadow .2s, border-color .2s; }
 .game-card:hover { transform: translateY(-5px); box-shadow: 0 12px 26px #193e3810; border-color: #aabfa7; }
 .game-image { position: relative; overflow: hidden; aspect-ratio: 5 / 3; }
+.passages-art {
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(24deg, #45291e 21%, transparent 21.4%) left bottom / 50% 55% no-repeat,
+    linear-gradient(-24deg, #45291e 21%, transparent 21.4%) right bottom / 50% 55% no-repeat,
+    linear-gradient(156deg, #703d29 33%, transparent 33.4%) left top / 50% 100% no-repeat,
+    linear-gradient(-156deg, #703d29 33%, transparent 33.4%) right top / 50% 100% no-repeat,
+    repeating-linear-gradient(0deg, #905842 0 15px, #713d30 16px 18px);
+}
+.passages-gate {
+  display: grid;
+  place-items: center;
+  width: 27%;
+  height: 61%;
+  border: 5px double #ffe3a1;
+  border-radius: 49% 49% 3% 3%;
+  background: radial-gradient(ellipse at bottom, #ffe9a9, #da844d 65%, #8a4b33);
+  outline: 7px solid #305e54;
+  box-shadow: 0 0 23px #ffd4839c;
+  color: #fff0bd;
+  font-size: clamp(22px, 4vw, 51px);
+}
 .game-image > img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
 .game-card:hover .game-image > img { transform: scale(1.025); }
 .genre { position: absolute; left: 16px; top: 16px; padding: 5px 10px; background: #fffdf6ed; color: var(--ink); border-radius: 6px; font-size: 10px; font-weight: 800; }
