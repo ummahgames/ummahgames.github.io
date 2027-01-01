@@ -31,9 +31,9 @@ The [workspace category index](../README.md) lists the five broad game types. Th
 | Swipe Slice | `/action/swipe/` | Mouse or touch |
 | Pearls of the Gulf | `/action/pearls/` | Keyboard arrow keys |
 
-Each card uses an absolute https://ummahgames.com/category/game/ URL so it reaches the game even when the landing page is hosted on a different server. The game links and section navigation work without JavaScript. JavaScript adds search, age/type/reading/player/level filters, and a random game chosen from the filtered results.
+Each card uses an absolute https://ummahgames.com/category/game/ URL so it reaches the game even when the landing page is hosted on a different server. The game links work without JavaScript. JavaScript adds search and age/type/reading/player/level filters.
 
-All 56 linked games include full-screen controls and layouts for computers, tablets, and phones. The icon in each game's header enters fullscreen, with an exit control available during play. Browsers that do not permit native fullscreen use an expanded page view and retain their browser bars. The landing page explains these controls and includes Pearls' touch-joystick support.
+All 56 linked games include full-screen controls and layouts for computers, tablets, and phones. The icon in each game's header enters fullscreen, with an exit control available during play. Browsers that do not permit native fullscreen use an expanded page view and retain their browser bars.
 
 ## Local preview
 
@@ -61,7 +61,7 @@ Changes to this checkout do not publish automatically until pushed to the existi
 - Local system fonts provide rounded typography without external font requests.
 - Game suggestions and contributions are welcome at [MSSHAMIM@PM.me](mailto:MSSHAMIM@PM.me).
 
-Edit `index.html` for content, `styles.css` for presentation, and `script.js` for search, filters, and the random-game link. Editorial age, reading, play-style, and shared-play guidance comes from `../game-kit/discovery.cjs`, distributed as `game-meta.js`. Age ranges are guidance rather than assessed suitability. Earlier raster artwork is retained but is no longer used by the landing page.
+Edit `index.html` for content, `styles.css` for presentation, and `script.js` for search and filters. Editorial age, reading, play-style, and shared-play guidance comes from `../game-kit/discovery.cjs`, distributed as `game-meta.js`. Age ranges are guidance rather than assessed suitability. Earlier raster artwork is retained but is no longer used by the landing page.
 
 The 49 toolkit game cards are generated between the MINI-GAMES comment markers from `../game-kit/catalog.js`. Change their canonical source there and run `node ../game-kit/build.cjs`; the other cards and landing content are preserved.
 
